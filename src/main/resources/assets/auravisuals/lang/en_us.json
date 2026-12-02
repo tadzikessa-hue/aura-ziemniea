@@ -1,5 +1,6 @@
 {
   "key.auravisuals.toggle": "Toggle aura",
-  "key.auravisuals.style": "Next aura style",
+  "key.auravisuals.style": "Next particle type",
+  "key.auravisuals.gui": "Open aura settings",
   "category.auravisuals": "Aura Visuals"
 }
